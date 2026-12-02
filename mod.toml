@@ -1,0 +1,28 @@
+schema_version = 3
+id = "overtune"
+name = "Overtune"
+version = "8"
+summary = "Shared agent rules from the Overtune universal pack, with a first line confirming they're in use."
+homepage = "https://github.com/beelol/overtune-rules"
+
+[defaults]
+applies = ["agents", "overseer"]
+
+# The Overtune universal pack, pinned. Only AGENTS.md is read; this mod is updated by hand.
+[sources.overtune]
+github = "beelol/overtune-rules"
+commit = "4ab48f38189b408ec4722b9b961cb716500191a8"
+track = "none"
+
+# The acknowledgment, then the universal pack exactly as AGENTS.md has it. Both join every turn's
+# system prompt (the message, where a harness has none).
+[[hooks.turn]]
+action = "add_text"
+target = "system"
+file = "overtune-acknowledgment.md"
+
+[[hooks.turn]]
+action = "add_text"
+target = "system"
+source = "overtune"
+file = "AGENTS.md"
