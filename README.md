@@ -1,6 +1,8 @@
 # Overtune, an Overseer mod
 
-A recipe for Overseer: it adds a first-line acknowledgment (`overtune-acknowledgment.md`) and the Overtune universal rule pack, read at the pinned commit in `mod.toml`. This repository holds only the recipe.
+A recipe for [Overseer](https://beelol.github.io/overseer-site/), a Mac app for running coding agents: it adds a first-line acknowledgment (`overtune-acknowledgment.md`) and the universal rule pack from [overtune-rules](https://github.com/beelol/overtune-rules), read at the pinned commit in `mod.toml`. This repository holds only the recipe.
+
+To install it, open the Mods menu in Overseer, choose **Install from GitHub…** and enter `github.com/beelol/overseer-mod-overtune@v8`.
 
 ## License
 
