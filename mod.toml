@@ -1,7 +1,7 @@
 schema_version = 3
 id = "overtune"
 name = "Overtune"
-version = "8"
+version = "9"
 summary = "Shared agent rules from the Overtune universal pack, with a first line confirming they're in use."
 homepage = "https://github.com/beelol/overtune-rules"
 
@@ -11,7 +11,7 @@ applies = ["agents", "overseer"]
 # The Overtune universal pack, pinned. Only AGENTS.md is read; this mod is updated by hand.
 [sources.overtune]
 github = "beelol/overtune-rules"
-commit = "4ab48f38189b408ec4722b9b961cb716500191a8"
+commit = "46bc5cf3d6648e077c4d4d6cd94f3216d7bcf106"
 track = "none"
 
 # The acknowledgment, then the universal pack exactly as AGENTS.md has it. Both join every turn's
